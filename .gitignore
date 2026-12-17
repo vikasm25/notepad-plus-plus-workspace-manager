@@ -1,0 +1,30 @@
+# Release binary: upload as a GitHub Release asset instead of committing it
+/release/Workspace.exe
+/release/NotepadPlusPlusWorkspaceInstaller*.exe
+/Notepad++_Workspace_Installer.exe
+/release/*.pdb
+
+# Per-user workspace state (never commit sessions or project paths)
+Profiles/
+**/Profiles/
+workspaces.txt
+hidden-workspaces.txt
+sidebar.txt
+folder.txt
+instance.txt
+
+# Temporary and backup files
+*.previous
+*.log
+*.tmp
+*.bak
+
+# Compiler and IDE output
+.vs/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.idb
+*.tlog/
