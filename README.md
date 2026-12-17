@@ -59,8 +59,10 @@ Upload only `release\NotepadPlusPlusWorkspaceInstaller-1.0.1.exe` as the GitHub 
 - `scripts\uninstall.cmd` and `scripts\uninstall.ps1` - removes installation while preserving profiles.
 - `release\` - generated executables; the binaries are not committed to Git.
 
-## Attribution and license
+## License and third-party asset
 
-The application icon comes from the [Notepad++ source repository](https://github.com/notepad-plus-plus/notepad-plus-plus/blob/master/PowerEditor/src/Notepad_plus.rc). Notepad++ and its icon belong to their respective project owners. This utility is independent and is not affiliated with or endorsed by Notepad++.
+The original source code and documentation are licensed under the MIT License; see [LICENSE](LICENSE). You may use, modify, redistribute, sublicense, and sell those parts, provided the copyright and permission notice are included.
 
-No license has been selected for this repository yet. Add a `LICENSE` file before granting others permission to reuse or redistribute the source.
+The bundled `assets\NotepadPlusPlus.ico` is a third-party Notepad++ icon and is excluded from the MIT grant. Its upstream resource file declares GPL-3.0-or-later terms. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the source and notice. The installer EXE embeds this icon, so redistribution of the EXE must also respect the icon's upstream terms.
+
+This utility is independent and is not affiliated with or endorsed by Notepad++.
